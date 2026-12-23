@@ -14,6 +14,5 @@ About 1,00,000 impressions in 10 days (estimate)
 Students and young professionals in India (Meta: 18–30, Google: 18–34)
 
 ## Strategy
-- Meta Ads: awareness campaign (social reach)
 - Google Ads: display campaign (websites and apps)
 - Planned budget: ₹5,000 (not actually spent)
