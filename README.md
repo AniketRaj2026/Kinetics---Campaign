@@ -1,18 +1,29 @@
-# Runova: Brand Awareness Campaign
-*Fictional brand for a student project. No products are sold.*
+# Kinetics: Google Ads Display Campaign
+
+*Fictional footwear brand for a student project. No products are sold.*
 
 **By:** Aniket Raj
+**Institute:** GNIOT Institute of Management Studies (GIMS)
+**Course:** ADOBE – Digital Marketing Skill Development
 
 ## Concept
-Lightweight everyday sneakers at ₹1,499. Offer: 10% off with code RUN10.
-Tagline: Run Your Way
+Kinetics is a footwear brand known for stylish, comfortable and innovative shoe designs, offered at an affordable price with quality as its main selling point. Tagline: Step Into Style.
 
 ## Objective
-About 1,00,000 impressions in 10 days (estimate)
+To build awareness of the Kinetics brand and drive the maximum number of quality visitors to the Kinetics website.
 
 ## Target Audience
-Students and young professionals in India (Meta: 18–30, Google: 18–34)
+Students, young professionals, gym-goers and casual sneaker buyers aged 18 to 34.
 
 ## Strategy
-- Google Ads: display campaign (websites and apps)
-- Planned budget: ₹5,000 (not actually spent)
+- Google Ads only: a Display campaign on the Google Display Network
+- Campaign "Display-1": daily budget ₹200.00, Maximize conversions with page views as the conversion goal
+- Ad group "Ad group 1": audience segments, demographics, 8 keywords, 6 topics, 18 placements, Optimized targeting on
+- One responsive display ad with 5 images, 2 logos, 5 headlines, a long headline and 5 descriptions
+
+## Status
+The campaign has been built and reviewed. It has not been published.
+
+## Files
+- Kinetics_Google_Ads_Display_Campaign.docx: full project report
+- creatives/: logos, posters and ad images
