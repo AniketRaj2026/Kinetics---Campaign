@@ -25,5 +25,9 @@ Students, young professionals, gym-goers and casual sneaker buyers aged 18 to 34
 The campaign has been built and reviewed. It has not been published.
 
 ## Files
-- Kinetics_Google_Ads_Display_Campaign.docx: full project report
+- Kinetics_Google_Ads_Display_Campaign.pdf: full project report
+- Kinetics_Google_Ads_Display_Campaign.docx: editable version of the report
 - creatives/: logos, posters and ad images
+
+## Website
+https://aniketraj2026.github.io/Kinetics---Campaign/
