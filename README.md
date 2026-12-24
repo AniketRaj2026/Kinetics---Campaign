@@ -13,8 +13,6 @@
 *Full Report*
 
 - [Download the full report (PDF)](Kinetics_Google_Ads_Display_Campaign.pdf)
-- [Editable report (Word)](Kinetics_Google_Ads_Display_Campaign.docx)
-
 ---
 
 *Project Description*
