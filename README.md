@@ -63,16 +63,10 @@ Kinetics is promoted through Google Ads only. The campaign uses Display ads on t
 - **Long headline:** Meet Kinetics: lightweight sneakers for class, work and weekends
 - **Descriptions:** Comfortable everyday shoes for students and young professionals · New from KINETICS. · Light sneakers made for your daily routine · Designed for everyday purpose and gym goers
 
-## Logos
-Two logo versions were added to the ad:
-- **Full-colour logo:** the Kinetics logo with black, orange and white elements
-- **White logo:** the Kinetics logo with orange accents, for use on dark backgrounds
-
 ## Creatives
-Five images were added to the responsive display ad:
-- **Promotional posters (2):** Kinetics posters with the logo, shoe and tagline
-- **Runner image (1):** a runner photograph used in the ad
-- **Generated shoe images (2):** generated images of a shoe on a running track
+- **Logos:** full-colour logo and white logo with orange accents (`creatives/`)
+- **Posters:** Kinetics promotional posters (`creatives/`)
+- **Ad images:** runner photo and generated shoe-on-track images (`creatives/`)
 
 ## Status
 The campaign has been built and reviewed up to the review stage. It has not been published.
